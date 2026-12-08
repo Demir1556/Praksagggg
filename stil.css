@@ -1,0 +1,47 @@
+ .forma {
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 30px;
+            background: #6fdcb6;
+            border-radius: 20px;
+            font-family: "Segoe UI", sans-serif;
+            font-size: 1em;
+            box-shadow: 10px 10px 20px 20px rgba(11, 59, 132, 0.2);
+        }
+
+        .forma input[type="submit"] {
+            color: white;
+            background-color: green;
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .grupa {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1%;
+        }
+
+        .grupa label {
+            width: 10%;
+            text-align: right;
+            margin-right: 10%;
+            font-weight: bold;
+        }
+
+        .grupa input {
+            width: 200px;
+        }
+
+        legend {
+            font-size: 1.5em;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        fieldset {
+            border: 2px solid #726a68;
+            padding: 40px;
+            border-radius: 10px;
+        }

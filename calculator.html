@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator</title>
+    <link rel="stylesheet" href="stil.css">
+     
+    <style>
+       
+    </style>
+
+    <script src="prvi.js">
+       
+    </script>
+
+</head>
+
+<body>
+
+    <fieldset>
+        <legend>Kalkulator</legend>
+
+        <form name="Forma" class="forma" method="post" action=""
+              onsubmit="operacije(event)">
+
+            <div class="grupa">
+                <label>Prvi broj:</label>
+                <input type="number" name="Sabirak1" step="any" required>
+            </div>
+
+            <div class="grupa">
+                <label>Drugi broj:</label>
+                <input type="number" name="Sabirak2" step="any" required>
+            </div>
+
+            <br>
+
+            <span>Izaberi računsku operaciju:</span>
+
+            <br><br>
+
+            <div class="grupa">
+                <label>Sabiranje:</label>
+                <input type="checkbox" name="Sabiranje">
+            </div>
+
+            <div class="grupa">
+                <label>Oduzimanje:</label>
+                <input type="checkbox" name="Oduzimanje">
+            </div>
+
+            <div class="grupa">
+                <label>Množenje:</label>
+                <input type="checkbox" name="Mnozenje">
+            </div>
+
+            <div class="grupa">
+                <label>Dijeljenje:</label>
+                <input type="checkbox" name="Dijeljenje">
+            </div>
+
+            <br>
+
+            <input type="submit" value="Izračunaj">
+
+        </form>
+    </fieldset>
+
+</body>
+</html>
